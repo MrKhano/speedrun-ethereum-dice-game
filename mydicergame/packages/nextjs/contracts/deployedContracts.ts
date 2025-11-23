@@ -105,7 +105,7 @@ const deployedContracts = {
       deployedOnBlock: 9575614,
     },
     RiggedRoll: {
-      address: "0x34308f30b3fECAb955a2c6E32e7Ee0EFD873C98F",
+      address: "0x0a8bc58234bf08F073b60b2264a798CaDaD99050",
       abi: [
         {
           inputs: [
@@ -117,47 +117,6 @@ const deployedContracts = {
           ],
           stateMutability: "nonpayable",
           type: "constructor",
-        },
-        {
-          inputs: [
-            {
-              internalType: "address",
-              name: "owner",
-              type: "address",
-            },
-          ],
-          name: "OwnableInvalidOwner",
-          type: "error",
-        },
-        {
-          inputs: [
-            {
-              internalType: "address",
-              name: "account",
-              type: "address",
-            },
-          ],
-          name: "OwnableUnauthorizedAccount",
-          type: "error",
-        },
-        {
-          anonymous: false,
-          inputs: [
-            {
-              indexed: true,
-              internalType: "address",
-              name: "previousOwner",
-              type: "address",
-            },
-            {
-              indexed: true,
-              internalType: "address",
-              name: "newOwner",
-              type: "address",
-            },
-          ],
-          name: "OwnershipTransferred",
-          type: "event",
         },
         {
           inputs: [],
@@ -187,28 +146,8 @@ const deployedContracts = {
         },
         {
           inputs: [],
-          name: "renounceOwnership",
-          outputs: [],
-          stateMutability: "nonpayable",
-          type: "function",
-        },
-        {
-          inputs: [],
           name: "riggedRoll",
           outputs: [],
-          stateMutability: "payable",
-          type: "function",
-        },
-        {
-          inputs: [
-            {
-              internalType: "address",
-              name: "newOwner",
-              type: "address",
-            },
-          ],
-          name: "transferOwnership",
-          outputs: [],
           stateMutability: "nonpayable",
           type: "function",
         },
@@ -216,7 +155,7 @@ const deployedContracts = {
           inputs: [
             {
               internalType: "address",
-              name: "_addr",
+              name: "_to",
               type: "address",
             },
             {
@@ -235,12 +174,8 @@ const deployedContracts = {
           type: "receive",
         },
       ],
-      inheritedFunctions: {
-        owner: "@openzeppelin/contracts/access/Ownable.sol",
-        renounceOwnership: "@openzeppelin/contracts/access/Ownable.sol",
-        transferOwnership: "@openzeppelin/contracts/access/Ownable.sol",
-      },
-      deployedOnBlock: 9575615,
+      inheritedFunctions: {},
+      deployedOnBlock: 9692367,
     },
   },
 } as const;
